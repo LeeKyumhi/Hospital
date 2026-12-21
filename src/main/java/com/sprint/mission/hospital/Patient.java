@@ -1,4 +1,4 @@
 package com.sprint.mission.hospital;
 
-public class Pstient {
+public class Patient {
 }

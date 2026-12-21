@@ -1,4 +1,4 @@
 package com.sprint.mission.hospital;
 
-public class Medicines {
+public class Medicine {
 }
